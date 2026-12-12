@@ -1,0 +1,12 @@
+{
+  "name": "save-point",
+  "description": "Scheduled, read-only Salesforce org metadata backups",
+  "owner": { "name": "Ben Bolding" },
+  "plugins": [
+    {
+      "name": "save-point",
+      "source": "./",
+      "description": "The org-backups skill, and a setup command that gets the kit, installs what's missing and sets up your org backups"
+    }
+  ]
+}

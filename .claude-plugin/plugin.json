@@ -1,0 +1,12 @@
+{
+  "name": "save-point",
+  "description": "Save Point: scheduled, read-only Salesforce org metadata backups. The org-backups skill and a setup command.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Ben Bolding"
+  },
+  "repository": "https://github.com/bbold-bb/save-point",
+  "skills": [
+    "./skill/org-backups"
+  ]
+}
